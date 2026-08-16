@@ -1,0 +1,46 @@
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Gestions de taches.exe
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Gestions de taches.deps.json
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Gestions de taches.runtimeconfig.json
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Gestions de taches.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Gestions de taches.pdb
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.Formaccueil.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.csproj.GenerateResource.cache
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.AssemblyInfoInputs.cache
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.AssemblyInfo.cs
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.csproj.CoreCompileInputs.cache
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\refint\Gestions de taches.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.pdb
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.genruntimeconfig.cache
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\ref\Gestions de taches.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormEmployes.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.Properties.Resources.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormTaches.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.Security.Permissions.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\System.Windows.Extensions.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions de taches.csproj.AssemblyReference.cache
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions.421BB070.Up2Date
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormHistorique.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormCommentaire.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormNotifications.resources
+C:\Users\LANDO\source\repos\Gestions de taches\Gestions de taches\obj\Debug\net8.0-windows\Gestions_de_taches.FormRapport.resources
